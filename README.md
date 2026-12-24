@@ -28,3 +28,7 @@ The script takes a few seconds. It prints the results on the screen and writes n
 
 In Table 1, the lower bound of zero in the first row follows from the theory, so the script does not print it.
 In the "Sensitivity rows", the columns are `rho`, the elasticity of substitution, the percentage output gain at exergy supplies of 1.5, 2, 3 and 5, and output as a percentage of the ceiling at an exergy supply of 3.
+
+## Licence
+
+The code is released under the MIT licence. See `LICENSE`.

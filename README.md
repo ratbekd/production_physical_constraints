@@ -19,7 +19,7 @@ The script takes a few seconds. It prints the results on the screen and writes n
 | Printed heading | Result in the paper |
 | --- | --- |
 | Plant with one scarce material | Table 1 |
-| Recovery saves exergy | Example in Section 5.5 |
+| Recovery saves exergy | Example in Section S7.2 of Online Resource 1 |
 | Below the candidate supply | Example in Section S7 of Online Resource 1 |
 | Metals recovered together | Examples in Section 5.4 and in Section S7 of Online Resource 1 |
 | Entry (rho = 1), and the lines below it | Table 2 and the discussion of it in Section 6 |

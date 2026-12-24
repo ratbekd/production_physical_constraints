@@ -29,6 +29,9 @@ print("  ceiling            %.4f" % golden_max(lambda v: min(cap(v)), 0, 50)[1])
 print("  lower bound        %.4f" % golden_max(lambda v: y0 * min(cap(v)) / 100, 0, 50)[1])
 print("  upper, output only %.4f" % max(upper(i / 1000) for i in range(1001)))
 print("  upper, shares 1/2  %.4f" % upper(0.5))
+g = y0 / 0.9 / 100  # largest value of a unit of capacity if efficiency is at least 0.9; the best plan has v <= 25
+print("  upper, efficiency of at least 0.9 %.4f" %
+      golden_max(lambda v: min(*cap(v), g * max(cap(v))), 0, 25)[1])
 v, h = golden_max(lambda v: 1 / sqrt(cap(v)[0] ** -2 + (cap(v)[1] + 1e-12) ** -2), 0, 50)
 print("  technology H       metal capacity = %.4f, output = %.4f, accounting output = %.4f" % (25 + v, h, 50 / sqrt(2)))
 
